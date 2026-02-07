@@ -1,0 +1,6 @@
+@FitSense_AR.Server_HostAddress = http://localhost:5257
+
+GET {{FitSense_AR.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

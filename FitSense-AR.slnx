@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="fitsense-ar.client/fitsense-ar.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="FitSense-AR.Server/FitSense-AR.Server.csproj" />
+</Solution>

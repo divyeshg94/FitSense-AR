@@ -1,0 +1,14 @@
+{
+  "/products": {
+    "target": "http://localhost:7149",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  },
+  "/recommendations": {
+    "target": "http://localhost:7149",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  }
+}

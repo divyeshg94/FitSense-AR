@@ -1,0 +1,29 @@
+<h1>FitSense AR Product Grid</h1>
+
+<div *ngIf="!products.length"><em>Loading products...</em></div>
+
+<div class="product-grid" *ngIf="products.length">
+  <div class="product-card" *ngFor="let product of products" (click)="selectProduct(product)">
+    <img src="https://via.placeholder.com/150" alt="{{product.name}}" />
+    <div class="product-name">{{ product.name }}</div>
+    <div class="product-category">{{ product.category }}</div>
+    <div class="product-style">Style: {{ product.styleTag }}</div>
+    <div class="product-color">Tone: {{ product.colorTone }}</div>
+  </div>
+</div>
+
+<div *ngIf="selectedProduct">
+  <h2>Selected Product</h2>
+  <div>{{ selectedProduct.name }}</div>
+</div>
+
+<div *ngIf="recommendations">
+  <h2>Recommended Bundle</h2>
+  <div *ngFor="let item of recommendations.bundle">
+    <div>{{ item.name }} ({{ item.category }})</div>
+  </div>
+  <h3>Why it works:</h3>
+  <ul>
+    <li *ngFor="let reason of recommendations.reasons">{{ reason }}</li>
+  </ul>
+</div>
