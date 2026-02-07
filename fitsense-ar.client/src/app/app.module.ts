@@ -4,10 +4,18 @@ import { BrowserModule } from '@angular/platform-browser';
 
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
+import { CameraPermissionComponent } from './screens/camera-permission/camera-permission.component';
+import { LandingComponent } from './screens/landing/landing.component';
+import { ProductGridComponent } from './screens/product-grid/product-grid.component';
+import { RecommendationPanelComponent } from './screens/recommendation-panel/recommendation-panel.component';
 
 @NgModule({
   declarations: [
-    AppComponent
+    AppComponent,
+    LandingComponent,
+    CameraPermissionComponent,
+    ProductGridComponent,
+    RecommendationPanelComponent
   ],
   imports: [
     BrowserModule, HttpClientModule,
@@ -17,3 +25,4 @@ import { AppComponent } from './app.component';
   bootstrap: [AppComponent]
 })
 export class AppModule { }
+

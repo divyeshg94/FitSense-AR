@@ -1,0 +1,7 @@
+<div class="camera-permission">
+  <h2>Camera Access Required</h2>
+  <button (click)="requestCamera()">Allow Camera</button>
+  <button (click)="denyCamera()">Deny</button>
+  <div *ngIf="error" class="error">{{error}}</div>
+  <button *ngIf="error" (click)="useSampleModel()">Use Sample Model</button>
+</div>
